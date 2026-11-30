@@ -4,7 +4,7 @@
 
 ![Sync Status](https://github.com/walksponge/training-data/actions/workflows/auto-sync.yml/badge.svg)
 
-**Last successful sync:** 2026-11-29 18:10:43 UTC
+**Last successful sync:** 2026-11-30 00:18:11 UTC
 
 Automated training data pipeline from [Intervals.icu](https://intervals.icu) for AI coaching analysis.
 Built on the [Section 11 Protocol](https://github.com/CrankAddict/section-11).
