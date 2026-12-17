@@ -5,14 +5,14 @@
     "extended_data_note": "ACWR and baselines calculated from 28 days of data",
     "capability_metrics_note": "The 'capability' block in derived_metrics contains durability trend (aggregate decoupling 7d/28d) and TID comparison (7d vs 28d distribution drift). These measure HOW the athlete expresses fitness, not just load. Use these for coaching context alongside traditional load metrics. Durability trend direction matters more than absolute values.",
     "quick_stats": {
-      "total_training_hours": 1.29,
-      "total_activities": 3,
-      "total_tss": 58
+      "total_training_hours": 1.71,
+      "total_activities": 4,
+      "total_tss": 73
     }
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-17T07:37:16.510121",
+    "last_updated": "2026-12-17T14:38:05.527189",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.5.1"
@@ -20,10 +20,10 @@
   "alerts": [
     {
       "metric": "acwr",
-      "value": 0.27,
+      "value": 0.34,
       "severity": "alarm",
       "threshold": "0.75 / 1.35",
-      "context": "ACWR 0.27 outside safe range. Injury/overreach risk elevated.",
+      "context": "ACWR 0.34 outside safe range. Injury/overreach risk elevated.",
       "persistence_days": null,
       "tier": 2
     },
@@ -47,8 +47,8 @@
   "summary": {
     "period_description": "Last 7 days of training (including today)",
     "note": "Duration calculated from API moving_time field.",
-    "total_duration_decimal_hours": 1.29,
-    "total_activities": 3,
+    "total_duration_decimal_hours": 1.71,
+    "total_activities": 4,
     "by_activity_type": {
       "Run": {
         "duration_decimal_hours": 1.08,
@@ -57,19 +57,19 @@
         "distance_km": 11.4
       },
       "Swim": {
-        "duration_decimal_hours": 0.21,
-        "count": 1,
-        "tss": 7,
-        "distance_km": 0.8
+        "duration_decimal_hours": 0.63,
+        "count": 2,
+        "tss": 22,
+        "distance_km": 2.5
       }
     }
   },
   "current_status": {
     "fitness": {
-      "ctl": 37.92,
-      "atl": 19.78,
-      "tsb": 18.14,
-      "ramp_rate": -5.37,
+      "ctl": 38.27,
+      "atl": 21.77,
+      "tsb": 16.5,
+      "ramp_rate": -5.02,
       "fitness_source": "From Intervals.icu API (reflects completed workouts)"
     },
     "thresholds": {
@@ -99,42 +99,42 @@
     "rhr_baseline_28d": 49.3,
     "latest_hrv": 61.0,
     "latest_rhr": 51,
-    "acwr": 0.27,
+    "acwr": 0.34,
     "acwr_interpretation": "undertraining",
-    "monotony": 0.59,
+    "monotony": 0.75,
     "monotony_interpretation": "normal",
     "primary_sport": "run",
     "primary_sport_monotony": null,
     "primary_sport_tss_7d": 51.0,
-    "effective_monotony": 0.59,
+    "effective_monotony": 0.75,
     "multi_sport_detected": true,
-    "strain": 34.0,
-    "stress_tolerance": 0.6,
-    "load_recovery_ratio": 0.6,
-    "tss_7d_total": 58.0,
-    "tss_28d_total": 848.0,
+    "strain": 55.0,
+    "stress_tolerance": 0.7,
+    "load_recovery_ratio": 0.7,
+    "tss_7d_total": 73.0,
+    "tss_28d_total": 863.0,
     "zone_distribution_7d": {
-      "z1_hours": 0.28,
-      "z2_hours": 0.76,
+      "z1_hours": 0.66,
+      "z2_hours": 0.81,
       "z3_hours": 0.24,
       "z4_plus_hours": 0.01,
-      "total_hours": 1.29
+      "total_hours": 1.71
     },
-    "grey_zone_percentage": 18.4,
+    "grey_zone_percentage": 14.0,
     "grey_zone_note": "Gray Zone % (Z3/tempo) - minimize in polarized training",
-    "quality_intensity_percentage": 0.4,
+    "quality_intensity_percentage": 0.3,
     "quality_intensity_note": "Quality Intensity % (Z4+/threshold+) - target ~20% in polarized training",
-    "polarisation_index": 0.81,
+    "polarisation_index": 0.86,
     "polarisation_note": "Easy time (Z1+Z2) / Total - target ~80% in polarized training",
     "hard_days_this_week": 0,
     "hard_days_note": "Zone ladder: z3+ >= 30min, z4+ >= 10min, z5+ >= 5min, z6+ >= 2min, z7 >= 1min. Cumulative thresholds per Seiler/Foster \u2014 higher zones need less time to qualify as hard",
     "seiler_tid_7d": {
-      "z1_seconds": 3767,
-      "z2_seconds": 852,
+      "z1_seconds": 5261,
+      "z2_seconds": 860,
       "z3_seconds": 20,
-      "z1_pct": 81.2,
-      "z2_pct": 18.4,
-      "z3_pct": 0.4,
+      "z1_pct": 85.7,
+      "z2_pct": 14.0,
+      "z3_pct": 0.3,
       "polarization_index": null,
       "classification": "Base"
     },
@@ -150,12 +150,12 @@
       "sport": "run"
     },
     "seiler_tid_28d": {
-      "z1_seconds": 31298,
-      "z2_seconds": 14944,
+      "z1_seconds": 32792,
+      "z2_seconds": 14952,
       "z3_seconds": 6007,
-      "z1_pct": 59.9,
-      "z2_pct": 28.6,
-      "z3_pct": 11.5,
+      "z1_pct": 61.0,
+      "z2_pct": 27.8,
+      "z3_pct": 11.2,
       "polarization_index": null,
       "classification": "Pyramidal"
     },
@@ -200,7 +200,7 @@
     },
     "phase_detected": "Recovery",
     "phase_triggers": [
-      "TSB 18.14 > +10"
+      "TSB 16.5 > +10"
     ],
     "seasonal_context": "Off-season / Transition",
     "benchmark_indoor": {
@@ -223,12 +223,12 @@
     "p_max": 998,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-17T07:37:16.509538",
+    "calculation_timestamp": "2026-12-17T14:38:05.526421",
     "data_quality": {
       "hrv_data_points": 7,
       "rhr_data_points": 7,
-      "activities_7d": 3,
-      "activities_28d": 28,
+      "activities_7d": 4,
+      "activities_28d": 29,
       "planned_workouts_7d": 0,
       "ftp_history_days": {
         "indoor": 0,
@@ -239,6 +239,48 @@
   "recent_activities": [
     {
       "id": "activity_1",
+      "date": "2026-12-17T12:21:41",
+      "type": "Swim",
+      "name": "Natation le midi",
+      "duration_hours": 0.42,
+      "distance_km": 1.7,
+      "tss": 15,
+      "intensity_factor": 44.87118,
+      "avg_power": null,
+      "normalized_power": null,
+      "avg_hr": 121,
+      "max_hr": 154,
+      "avg_cadence": 23.256496,
+      "avg_speed": 4.1,
+      "max_speed": 4.7,
+      "avg_pace": null,
+      "avg_temp": 27.99441,
+      "weather": null,
+      "humidity": null,
+      "wind_speed": null,
+      "work_kj": null,
+      "calories": 347,
+      "carbs_used": null,
+      "carbs_ingested": null,
+      "variability_index": null,
+      "decoupling": null,
+      "elevation_m": null,
+      "feel": null,
+      "rpe": null,
+      "zone_distribution": {
+        "hr_zones": {
+          "z1_time": 1346,
+          "z2_time": 148,
+          "z3_time": 8,
+          "z4_time": 0,
+          "z5_time": 0,
+          "z6_time": 0,
+          "z7_time": 0
+        }
+      }
+    },
+    {
+      "id": "activity_2",
       "date": "2026-12-16T12:47:35",
       "type": "Run",
       "name": "Training Session",
@@ -289,7 +331,7 @@
       }
     },
     {
-      "id": "activity_2",
+      "id": "activity_3",
       "date": "2026-12-12T13:10:55",
       "type": "Swim",
       "name": "Natation dans l'apr\u00e8s-midi",
@@ -331,7 +373,7 @@
       }
     },
     {
-      "id": "activity_3",
+      "id": "activity_4",
       "date": "2026-12-12T12:34:56",
       "type": "Run",
       "name": "Training Session",
@@ -491,9 +533,9 @@
   ],
   "planned_workouts": [],
   "weekly_summary": {
-    "total_training_hours": 1.29,
-    "total_tss": 58,
-    "activities_count": 3,
+    "total_training_hours": 1.71,
+    "total_tss": 73,
+    "activities_count": 4,
     "avg_hrv": 61.9,
     "avg_resting_hr": 53.4
   },
