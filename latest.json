@@ -12,7 +12,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-19T08:26:11.772176",
+    "last_updated": "2026-12-19T14:28:41.778754",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.5.1"
@@ -91,20 +91,20 @@
     },
     "current_metrics": {
       "weight_kg": 65.0,
-      "resting_hr": 45,
-      "hrv": 69.0,
+      "resting_hr": 46,
+      "hrv": 71.0,
       "sleep_quality": null,
-      "sleep_hours": 3.75
+      "sleep_hours": 9.55
     }
   },
   "derived_metrics": {
-    "recovery_index": 1.26,
-    "hrv_baseline_7d": 64.3,
-    "rhr_baseline_7d": 53,
-    "hrv_baseline_28d": 61.1,
+    "recovery_index": 1.27,
+    "hrv_baseline_7d": 64.6,
+    "rhr_baseline_7d": 53.1,
+    "hrv_baseline_28d": 61.2,
     "rhr_baseline_28d": 49.4,
-    "latest_hrv": 69.0,
-    "latest_rhr": 45,
+    "latest_hrv": 71.0,
+    "latest_rhr": 46,
     "acwr": 0.24,
     "acwr_interpretation": "undertraining",
     "monotony": 0.56,
@@ -229,7 +229,7 @@
     "p_max": 996,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-19T08:26:11.771755",
+    "calculation_timestamp": "2026-12-19T14:28:41.778256",
     "data_quality": {
       "hrv_data_points": 7,
       "rhr_data_points": 7,
@@ -473,16 +473,16 @@
     {
       "date": "2026-12-19",
       "weight_kg": null,
-      "resting_hr": 45,
-      "hrv_rmssd": 69.0,
+      "resting_hr": 46,
+      "hrv_rmssd": 71.0,
       "hrv_sdnn": null,
-      "sleep_hours": 3.75,
+      "sleep_hours": 9.55,
       "sleep_quality": null,
       "sleep_score": null,
       "mental_energy": null,
       "fatigue": null,
       "soreness": null,
-      "avg_sleeping_hr": 45.0,
+      "avg_sleeping_hr": 44.0,
       "vo2max": null
     }
   ],
@@ -491,8 +491,8 @@
     "total_training_hours": 1.17,
     "total_tss": 45,
     "activities_count": 3,
-    "avg_hrv": 64.3,
-    "avg_resting_hr": 53.0
+    "avg_hrv": 64.6,
+    "avg_resting_hr": 53.1
   },
   "race_calendar": {
     "next_race": null,
