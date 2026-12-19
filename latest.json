@@ -12,7 +12,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-19T02:27:57.618820",
+    "last_updated": "2026-12-19T08:26:11.772176",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.5.1"
@@ -91,20 +91,20 @@
     },
     "current_metrics": {
       "weight_kg": 65.0,
-      "resting_hr": 49,
-      "hrv": null,
+      "resting_hr": 45,
+      "hrv": 69.0,
       "sleep_quality": null,
-      "sleep_hours": null
+      "sleep_hours": 3.75
     }
   },
   "derived_metrics": {
-    "recovery_index": null,
-    "hrv_baseline_7d": 63.5,
-    "rhr_baseline_7d": 54.3,
-    "hrv_baseline_28d": 60.9,
-    "rhr_baseline_28d": 49.5,
-    "latest_hrv": null,
-    "latest_rhr": null,
+    "recovery_index": 1.26,
+    "hrv_baseline_7d": 64.3,
+    "rhr_baseline_7d": 53,
+    "hrv_baseline_28d": 61.1,
+    "rhr_baseline_28d": 49.4,
+    "latest_hrv": 69.0,
+    "latest_rhr": 45,
     "acwr": 0.24,
     "acwr_interpretation": "undertraining",
     "monotony": 0.56,
@@ -116,7 +116,7 @@
     "multi_sport_detected": true,
     "strain": 25.0,
     "stress_tolerance": 0.4,
-    "load_recovery_ratio": null,
+    "load_recovery_ratio": 0.4,
     "tss_7d_total": 45.0,
     "tss_28d_total": 755.0,
     "zone_distribution_7d": {
@@ -229,10 +229,10 @@
     "p_max": 996,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-19T02:27:57.618095",
+    "calculation_timestamp": "2026-12-19T08:26:11.771755",
     "data_quality": {
-      "hrv_data_points": 6,
-      "rhr_data_points": 6,
+      "hrv_data_points": 7,
+      "rhr_data_points": 7,
       "activities_7d": 3,
       "activities_28d": 25,
       "planned_workouts_7d": 0,
@@ -473,16 +473,16 @@
     {
       "date": "2026-12-19",
       "weight_kg": null,
-      "resting_hr": null,
-      "hrv_rmssd": null,
+      "resting_hr": 45,
+      "hrv_rmssd": 69.0,
       "hrv_sdnn": null,
-      "sleep_hours": null,
+      "sleep_hours": 3.75,
       "sleep_quality": null,
       "sleep_score": null,
       "mental_energy": null,
       "fatigue": null,
       "soreness": null,
-      "avg_sleeping_hr": null,
+      "avg_sleeping_hr": 45.0,
       "vo2max": null
     }
   ],
@@ -491,8 +491,8 @@
     "total_training_hours": 1.17,
     "total_tss": 45,
     "activities_count": 3,
-    "avg_hrv": 63.5,
-    "avg_resting_hr": 54.3
+    "avg_hrv": 64.3,
+    "avg_resting_hr": 53.0
   },
   "race_calendar": {
     "next_race": null,
